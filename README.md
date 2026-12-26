@@ -1,16 +1,16 @@
-## Hi there 👋
+# Anup Chouhan
 
-<!--
-**anupchouhan/anupchouhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Digital product creator. I build planners, prompt packs and simple creator tools.
 
-Here are some ideas to get you started:
+## What I make
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Printable planners for goal setting, weekly planning and habit tracking
+- ChatGPT prompt packs for creators
+- Simple tools that help beginners start and stay consistent
+
+## Links
+
+- Gumroad store: https://anupchouhan.gumroad.com
+- Medium: https://medium.com/@anoopchouhan
+- Substack: https://anup201.substack.com
+- Instagram: https://www.instagram.com/thedigitalblueprinthq
